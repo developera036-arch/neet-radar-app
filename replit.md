@@ -1,62 +1,44 @@
-# NEET Radar - Cyberpunk PWA
+# N.E.E.T. RADAR - Cyberpunk PWA
 
 ## Overview
-High-performance Cyberpunk-themed Progressive Web App featuring a 3D radar visualization built with React, Three.js, and Vite. Optimized for high-end Android devices like the RedMagic 10 Pro.
+High-performance Cyberpunk PWA featuring a 3D procedural city visualization with neon-lit buildings, custom shaders, and post-processing effects. Optimized for RedMagic 10 Pro.
 
 ## Tech Stack
-- **Frontend Framework**: React 18
+- **Frontend**: React 19
 - **3D Graphics**: Three.js with React Three Fiber
-- **Post-processing**: @react-three/postprocessing
-- **State Management**: Zustand
+- **Post-processing**: @react-three/postprocessing (Bloom, Scanline, Noise, Vignette)
 - **Styling**: Styled Components
-- **Build Tool**: Vite
+- **Build Tool**: Vite 6
 - **PWA**: vite-plugin-pwa
 
 ## Project Structure
 ```
 /
-├── index.html              # Entry HTML with PWA meta tags
-├── vite.config.js          # Vite config with PWA plugin
-├── package.json            # Dependencies
+├── index.html          # Entry HTML
+├── vite.config.js      # Vite config with PWA
+├── package.json        # Dependencies
 ├── public/
-│   └── favicon.svg         # Animated radar favicon
+│   └── favicon.svg     # Radar favicon
 └── src/
-    ├── index.jsx           # React entry point
-    ├── App.jsx             # Main app component with Canvas
-    ├── styles/
-    │   └── global.css      # Global styles with cyberpunk theme
-    ├── store/
-    │   └── useStore.js     # Zustand state management
-    └── components/
-        ├── Scene.jsx       # Main 3D scene with post-processing
-        ├── RadarDisc.jsx   # Radar base with concentric rings
-        ├── RadarSweep.jsx  # Animated radar sweep line
-        ├── GridFloor.jsx   # Cyberpunk grid floor
-        ├── Targets.jsx     # Target markers
-        ├── ParticleField.jsx # Ambient particles
-        ├── Overlay.jsx     # HUD overlay with status
-        └── LoadingScreen.jsx # Cyberpunk loading screen
+    ├── main.jsx        # React entry point
+    ├── index.css       # Base styles
+    └── App.jsx         # Main app with 3D city scene
 ```
 
 ## Features
-- 3D radar visualization with WebGL
-- Post-processing effects (Bloom, Chromatic Aberration, Scanlines)
-- Real-time animated sweep and targets
-- PWA support with offline capability
-- Touch-optimized controls
-- Cyberpunk aesthetic with neon colors
+- 200 instanced neon buildings with custom shader
+- Animated glow effect pulsing up buildings
+- Auto-rotating camera flyover
+- Post-processing effects (Bloom, Scanlines, Noise, Vignette)
+- PWA with offline support
+- Portrait orientation optimized
 
-## Running the Project
+## Commands
 ```bash
-npm run dev    # Development server on port 5000
-npm run build  # Production build
-npm run preview # Preview production build
+npm run dev      # Dev server on port 5000
+npm run build    # Production build
+npm run preview  # Preview build
 ```
 
-## User Preferences
-- Target device: RedMagic 10 Pro (high-end Android)
-- High-performance graphics preferred
-- Cyberpunk aesthetic with cyan/magenta color scheme
-
-## Recent Changes
-- January 15, 2026: Initial setup with complete Cyberpunk PWA implementation
+## Target Device
+RedMagic 10 Pro (High-end Android)
